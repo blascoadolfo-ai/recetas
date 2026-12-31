@@ -10,62 +10,74 @@
   "resumen": "15 personas · 4 h 15 min",
   "dibujo": "roast",
   "ing": [
-   "3.5 kg de ribeye sin hueso, en una sola pieza",
-   "35 g de sal (10 g por kilo)",
-   "Pimienta negra al gusto (opcional)",
-   "Hilo de cocina 100% algodón, sin teñir (opcional)"
+   "3500 g de ribeye sin hueso, en una sola pieza",
+   "35 g de sal",
+   "5 g de pimienta negra molida",
+   "3 kg de papas"
   ],
   "pasos": [
    {
     "n": "Salar",
-    "x": "Seca bien los 3.5 kg de ribeye y cúbrelo con los 35 g de sal. Déjalo destapado en el refrigerador hasta que lo vayas a sellar.",
+    "x": "Seca bien los 3500 g de ribeye y cúbrelo con los 35 g de sal. Déjalo destapado en el refrigerador hasta sellarlo.",
     "antes": null,
     "t": 0
    },
    {
     "n": "Preparar",
-    "x": "Amarra la carne cada 4 cm si tienes hilo de algodón. Prende el Coyote al máximo y precalienta el horno en Convection Roast a 120 °C (250 °F).",
+    "x": "Prende el Coyote al máximo y precalienta el horno en Convection Roast a 120 °C, unos 15 minutos. Si tienes hilo de algodón, amarra la carne.",
     "antes": 255,
     "t": 15
    },
    {
     "n": "Sellar",
-    "x": "Sella 2 minutos por lado, 10 minutos en total. Voltea con dos pinzas, sin picarla. No la dejes sola: si hay flamazo, muévela.",
+    "x": "Ponle los 5 g de pimienta. Sella 2 minutos por lado, 10 minutos en total. Voltea con pinzas. No la dejes sola: muévela si hay flamazo.",
     "antes": 240,
     "t": 10
    },
    {
+    "n": "Poner la sonda",
+    "x": "Pasa la carne a una rejilla sobre charola, con la grasa hacia arriba. Mete la sonda de lado hasta el centro de la parte más gruesa.",
+    "antes": 230,
+    "t": 0
+   },
+   {
     "n": "Hornear",
-    "x": "Pásala a una rejilla sobre charola con borde, con la grasa hacia arriba. Mete la sonda de lado hasta el centro de la parte más gruesa y prográmala a 52 °C (125 °F). Tarda entre 2 y 2.5 horas. Manda la sonda, no el reloj.",
+    "x": "Hornea a 120 °C hasta que la sonda marque 52 °C, entre 120 y 150 minutos. Guíate por la sonda, no por el reloj.",
     "antes": 225,
     "t": 0
    },
    {
     "n": "Reposar",
-    "x": "Saca la carne en cuanto marque 52 °C. Tápala con aluminio flojo y déjala reposar 60 minutos. Sube a unos 55 °C. Quita la sonda del horno y súbelo a 220 °C (425 °F).",
+    "x": "Saca la carne y tápala con aluminio flojo. Déjala reposar 60 minutos. Sube a unos 55 °C.",
     "antes": 75,
     "t": 60
    },
    {
+    "n": "Subir el horno",
+    "x": "Quita la sonda del horno y súbelo a 220 °C, unos 15 minutos.",
+    "antes": 75,
+    "t": 15
+   },
+   {
     "n": "Papas",
-    "x": "Mete las papas a 220 °C (425 °F) por unos 45 minutos, hasta que doren. Voltéalas a la mitad.",
+    "x": "Hornea los 3 kg de papas a 220 °C por 45 minutos, hasta que doren. Voltéalas a la mitad.",
     "antes": 60,
     "t": 45
    },
    {
     "n": "Costra final",
-    "x": "Opcional: saca las papas, sube el horno a 250 °C (475-500 °F) y mete la carne, sin aluminio ni sonda, 5 minutos.",
+    "x": "Saca las papas y sube el horno a 250 °C. Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente.",
     "antes": 12,
     "t": 5
    },
    {
     "n": "Rebanar",
-    "x": "Quita todo el hilo. Rebana en contra de la fibra, de medio centímetro o menos. Guarda las puntas para quien la quiera más cocida.",
+    "x": "Quita el hilo. Rebana en contra de la fibra, de medio centímetro o menos. Guarda las puntas para quien la quiera más cocida.",
     "antes": 5,
     "t": 0
    }
   ],
-  "nota": "Si la carne sale antes, aguanta hasta 90 minutos tapada. La costra final la revive."
+  "nota": "En °F: 120 °C es 250, 52 °C es 125, 220 °C es 425 y 250 °C es 475 a 500. Si la carne sale antes, aguanta hasta 90 minutos tapada. El hilo es opcional: de cocina, 100% algodón y sin teñir."
  },
  {
   "id": "picana",
