@@ -1,0 +1,138 @@
+[
+ {
+  "id": "roast-beef",
+  "nombre": "Roast beef de ribeye",
+  "desc": "Sellado en el Coyote y terminado lento en el horno. Término medio rojo.",
+  "porciones": 15,
+  "prep": "PT25M",
+  "coccion": "PT2H45M",
+  "total": "PT4H15M",
+  "resumen": "15 personas · 4 h 15 min",
+  "dibujo": "roast",
+  "ing": [
+   "3.5 kg de ribeye sin hueso, en una sola pieza",
+   "35 g de sal (10 g por kilo)",
+   "Pimienta negra al gusto (opcional)",
+   "Hilo de cocina 100% algodón, sin teñir (opcional)"
+  ],
+  "pasos": [
+   {
+    "n": "Salar",
+    "x": "Seca bien los 3.5 kg de ribeye y cúbrelo con los 35 g de sal. Déjalo destapado en el refrigerador hasta que lo vayas a sellar.",
+    "antes": null,
+    "t": 0
+   },
+   {
+    "n": "Preparar",
+    "x": "Amarra la carne cada 4 cm si tienes hilo de algodón. Prende el Coyote al máximo y precalienta el horno en Convection Roast a 120 °C (250 °F).",
+    "antes": 255,
+    "t": 15
+   },
+   {
+    "n": "Sellar",
+    "x": "Sella 2 minutos por lado, 10 minutos en total. Voltea con dos pinzas, sin picarla. No la dejes sola: si hay flamazo, muévela.",
+    "antes": 240,
+    "t": 10
+   },
+   {
+    "n": "Hornear",
+    "x": "Pásala a una rejilla sobre charola con borde, con la grasa hacia arriba. Mete la sonda de lado hasta el centro de la parte más gruesa y prográmala a 52 °C (125 °F). Tarda entre 2 y 2.5 horas. Manda la sonda, no el reloj.",
+    "antes": 225,
+    "t": 0
+   },
+   {
+    "n": "Reposar",
+    "x": "Saca la carne en cuanto marque 52 °C. Tápala con aluminio flojo y déjala reposar 60 minutos. Sube a unos 55 °C. Quita la sonda del horno y súbelo a 220 °C (425 °F).",
+    "antes": 75,
+    "t": 60
+   },
+   {
+    "n": "Papas",
+    "x": "Mete las papas a 220 °C (425 °F) por unos 45 minutos, hasta que doren. Voltéalas a la mitad.",
+    "antes": 60,
+    "t": 45
+   },
+   {
+    "n": "Costra final",
+    "x": "Opcional: saca las papas, sube el horno a 250 °C (475-500 °F) y mete la carne, sin aluminio ni sonda, 5 minutos.",
+    "antes": 12,
+    "t": 5
+   },
+   {
+    "n": "Rebanar",
+    "x": "Quita todo el hilo. Rebana en contra de la fibra, de medio centímetro o menos. Guarda las puntas para quien la quiera más cocida.",
+    "antes": 5,
+    "t": 0
+   }
+  ],
+  "nota": "Si la carne sale antes, aguanta hasta 90 minutos tapada. La costra final la revive."
+ },
+ {
+  "id": "picana",
+  "nombre": "Picaña en el Coyote",
+  "desc": "Indirecto con tapa, luego fuego directo. Costra por fuera, pareja por dentro.",
+  "porciones": 4,
+  "prep": "PT40M",
+  "coccion": "PT1H5M",
+  "total": "PT1H55M",
+  "resumen": "4 personas · 1 h 55 min",
+  "dibujo": "picana",
+  "ing": [
+   "1400 g de picaña entera, con su capa de grasa",
+   "20 g de sal gruesa",
+   "4 g de pimienta negra molida",
+   "4 g de chile en polvo picante"
+  ],
+  "pasos": [
+   {
+    "n": "Templar",
+    "x": "Saca la picaña del refrigerador 30 a 40 minutos antes. Sécala bien con papel.",
+    "antes": 125,
+    "t": 35
+   },
+   {
+    "n": "Rub",
+    "x": "Mezcla 20 g de sal gruesa, 4 g de pimienta y 4 g de chile en polvo. Cubre la picaña por todos lados y deja que la superficie se seque.",
+    "antes": 95,
+    "t": 0
+   },
+   {
+    "n": "Preparar el indirecto",
+    "x": "Enciende los quemadores 1, 2, 4 y 5 y deja apagado el 3. Cierra la tapa y lleva el asador a 180-200 °C, unos 10 minutos.",
+    "antes": 90,
+    "t": 10
+   },
+   {
+    "n": "Cocción indirecta",
+    "x": "Pon la picaña sobre el quemador 3 apagado, con la grasa hacia arriba y la tapa cerrada. Cocina hasta 52-54 °C internos, entre 45 y 70 minutos.",
+    "antes": 80,
+    "t": 45
+   },
+   {
+    "n": "Calentar para sellar",
+    "x": "Saca la picaña un momento. Sube todos los quemadores al máximo, unos 4 minutos, hasta que las parrillas estén al rojo.",
+    "antes": 23,
+    "t": 4
+   },
+   {
+    "n": "Sellar",
+    "x": "Ponla directo sobre la llama, con la grasa hacia abajo primero. Sella de 2 a 3 minutos por lado. Retira a 57 °C para término medio.",
+    "antes": 19,
+    "t": 6
+   },
+   {
+    "n": "Reposar",
+    "x": "Deja reposar 10 minutos en tabla o envuelta en aluminio. Sube a unos 60 °C.",
+    "antes": 13,
+    "t": 10
+   },
+   {
+    "n": "Cortar",
+    "x": "Rebana siempre en contra de la fibra y sirve.",
+    "antes": 3,
+    "t": 0
+   }
+  ],
+  "nota": "Medio rojo: retirar a 54 °C. Término medio: 57 °C. Tres cuartos: 62 °C."
+ }
+]
