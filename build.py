@@ -31,7 +31,7 @@ def dur(m):
 
 for r in R:
     ld = {"@context": "https://schema.org", "@type": "Recipe", "name": r['nombre'], "description": r['desc'],
-          "image": [f"{base}/{r['id']}.png"], "inLanguage": "es-MX",
+          "image": [f"{base}/{r['foto']}"], "inLanguage": "es-MX",
           "author": {"@type": "Person", "name": "Adolfo Blasco"},
           "recipeCategory": "Plato fuerte", "recipeYield": f"{r['porciones']} porciones",
           "prepTime": r['prep'], "cookTime": r['coccion'], "totalTime": r['total'],
@@ -42,11 +42,11 @@ for r in R:
     pasos = ''.join(f"<li><h3>{e(p['n'])}</h3><p>{e(p['x'])}</p>" +
                     (f"<p class=\"ant\">Empieza {dur(p['antes'])} antes de servir</p>" if p['antes'] else '') + '</li>' for p in r['pasos'])
     body = f'''<header><a href="{base}/">‹ Todas las recetas</a>
-<div class="hero"><div><h1>{e(r['nombre'])}</h1><p>{e(r['desc'])} {e(r['resumen'])}.</p></div><img src="{base}/{r['id']}.png" alt=""></div></header>
-<main><h2>Ingredientes</h2><ul>{ing}</ul><h2>Pasos</h2><ol>{pasos}</ol><p class="ant">{e(r['nota'])}</p></main>'''
+<div class="hero"><div><h1>{e(r['nombre'])}</h1><p>{e(r['desc'])} {e(r['resumen'])}.</p></div><img src="{base}/{r['foto']}" alt=""></div></header>
+<main><h2>Ingredientes</h2><ul>{ing}</ul><h2>Pasos</h2><ol>{pasos}</ol><p class="ant">{e(r['nota'])}</p><p class="ant"><a href="{r['fuente']}">{e(r['credito'])}</a></p></main>'''
     (out/f"{r['id']}.html").write_text(page(r['nombre'], body, f'<script type="application/ld+json">\n{data}\n</script>\n'))
 
-cards = ''.join(f'''<a class="card" href="{base}/{r['id']}.html"><img src="{base}/{r['id']}.png" alt=""><div><h2>{e(r['nombre'])}</h2><p>{e(r['resumen'])}</p></div></a>''' for r in R)
+cards = ''.join(f'''<a class="card" href="{base}/{r['id']}.html"><img src="{base}/{r['foto']}" alt=""><div><h2>{e(r['nombre'])}</h2><p>{e(r['resumen'])}</p></div></a>''' for r in R)
 (out/'index.html').write_text(page('Recetario Montecarlo', f'<header><h1>Recetario Montecarlo</h1></header><main>{cards}</main>'))
 (out/'.nojekyll').write_text('')
 print('ok', len(R))

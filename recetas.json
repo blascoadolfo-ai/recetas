@@ -77,7 +77,10 @@
     "t": 0
    }
   ],
-  "nota": "En °F: 120 °C es 250, 52 °C es 125, 220 °C es 425 y 250 °C es 475 a 500. Si la carne sale antes, aguanta hasta 90 minutos tapada. El hilo es opcional: de cocina, 100% algodón y sin teñir."
+  "nota": "En °F: 120 °C es 250, 52 °C es 125, 220 °C es 425 y 250 °C es 475 a 500. Si la carne sale antes, aguanta hasta 90 minutos tapada. El hilo es opcional: de cocina, 100% algodón y sin teñir.",
+  "foto": "roast-beef.jpg",
+  "credito": "Foto: Akahito Yamabe, dominio público (CC0)",
+  "fuente": "https://commons.wikimedia.org/wiki/File:Roast_beef_dish.jpg"
  },
  {
   "id": "picana",
@@ -145,6 +148,9 @@
     "t": 0
    }
   ],
-  "nota": "Medio rojo: retirar a 54 °C. Término medio: 57 °C. Tres cuartos: 62 °C."
+  "nota": "Medio rojo: retirar a 54 °C. Término medio: 57 °C. Tres cuartos: 62 °C.",
+  "foto": "picana.jpg",
+  "credito": "Foto: Darubrub, CC BY-SA 4.0, recortada",
+  "fuente": "https://commons.wikimedia.org/wiki/File:GrilledPicanha.jpg"
  }
 ]
