@@ -15,7 +15,8 @@
    "38 g de sal",
    "5 g de pimienta negra molida",
    "3 kg de papas",
-   "1 kg de orzo seco"
+   "1 kg de orzo seco",
+   "500 g de chícharos limpios o congelados"
   ],
   "pasos": [
    {
@@ -86,7 +87,7 @@
    },
    {
     "n": "Orzo",
-    "x": "Echa 1 kg de orzo al agua hirviendo y cuécelo 9 minutos. Escúrrelo y ponle aceite de oliva para que no se pegue.",
+    "x": "Cuece 1 kg de orzo 9 minutos. En los últimos 2 minutos agrega 500 g de chícharos. Escurre y ponle aceite de oliva.",
     "antes": 25,
     "t": 9
    },
