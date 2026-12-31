@@ -54,14 +54,14 @@
     "t": 55
    },
    {
-    "n": "Filetes",
-    "x": "Pon los 3 filetes secos y con aceite en la charola caliente. Sube el horno a 250 °C. Si son delgados, mételos 5 minutos después.",
+    "n": "Filetes y dorar papas",
+    "x": "Quita el aluminio a las papas y sube el horno a 250 °C. Pon los filetes con aceite en la charola caliente. Si son delgados, 5 minutos después.",
     "antes": 20,
     "t": 8
    },
    {
-    "n": "Salen las papas, entra la carne",
-    "x": "Saca las papas y voltea los filetes. Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente.",
+    "n": "Costra final",
+    "x": "Voltea los filetes y mete la carne 5 minutos, sin aluminio ni sonda. Deja las papas adentro; si no caben o ya doraron, sácalas.",
     "antes": 12,
     "t": 5
    },
