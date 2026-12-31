@@ -11,14 +11,15 @@
   "dibujo": "roast",
   "ing": [
    "3330 g de ribeye sin hueso, en una sola pieza",
-   "33 g de sal",
+   "500 g de filetes chicos, 3 piezas",
+   "38 g de sal",
    "5 g de pimienta negra molida",
    "3 kg de papas"
   ],
   "pasos": [
    {
     "n": "Salar",
-    "x": "Seca bien los 3330 g de ribeye y cúbrelo con los 33 g de sal. Déjalo destapado en el refrigerador hasta sellarlo.",
+    "x": "Cubre los 3330 g de ribeye con 33 g de sal y los 3 filetes con 5 g. Déjalos secos y destapados en el refrigerador.",
     "antes": null,
     "t": 0
    },
@@ -60,19 +61,31 @@
    },
    {
     "n": "Papas",
-    "x": "Hornea los 3 kg de papas a 220 °C por 45 minutos, hasta que doren. Voltéalas a la mitad.",
+    "x": "Hornea los 3 kg de papas a 220 °C por 45 minutos. Voltéalas a la mitad. Mete también una charola vacía para los filetes.",
     "antes": 60,
     "t": 45
    },
    {
+    "n": "Filetes",
+    "x": "Pon los 3 filetes secos y con aceite en la charola caliente. Hornéalos 12 minutos. Si son delgados, mételos 5 minutos después.",
+    "antes": 20,
+    "t": 12
+   },
+   {
+    "n": "Sacar las papas",
+    "x": "Saca las papas y sube el horno a 250 °C. Voltea los filetes.",
+    "antes": 15,
+    "t": 0
+   },
+   {
     "n": "Costra final",
-    "x": "Saca las papas y sube el horno a 250 °C. Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente.",
+    "x": "Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente. Deja adentro los filetes. Saca todo al terminar.",
     "antes": 12,
     "t": 5
    },
    {
     "n": "Rebanar",
-    "x": "Quita el hilo. Rebana en contra de la fibra, de medio centímetro o menos. Guarda las puntas para quien la quiera más cocida.",
+    "x": "Quita el hilo. Rebana a lo ancho con cuchillo largo y afilado, de medio centímetro o menos. Haz lo mismo con los filetes.",
     "antes": 5,
     "t": 0
    }
@@ -80,7 +93,8 @@
   "nota": "En °F: 120 °C es 250, 52 °C es 125, 220 °C es 425 y 250 °C es 475 a 500. Si la carne sale antes, aguanta hasta 90 minutos tapada. El hilo es opcional: de cocina, 100% algodón y sin teñir.",
   "foto": "roast-beef.jpg",
   "credito": "Foto: Akahito Yamabe, dominio público (CC0)",
-  "fuente": "https://commons.wikimedia.org/wiki/File:Roast_beef_dish.jpg"
+  "fuente": "https://commons.wikimedia.org/wiki/File:Roast_beef_dish.jpg",
+  "cena": "22:00"
  },
  {
   "id": "picana",

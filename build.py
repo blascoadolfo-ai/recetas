@@ -29,6 +29,10 @@ def page(title, body, extra=''):
 def dur(m):
     return f'{m//60} h' + (f' {m%60} min' if m % 60 else '') if m >= 60 else f'{m} min'
 
+def hora(c, m):
+    v = (int(c[:2])*60 + int(c[3:]) - m) % 1440
+    return f"{(v//60 - 1) % 12 + 1}:{v%60:02d} {'am' if v < 720 else 'pm'}"
+
 for r in R:
     ld = {"@context": "https://schema.org", "@type": "Recipe", "name": r['nombre'], "description": r['desc'],
           "image": [f"{base}/{r['foto']}"], "inLanguage": "es-MX",
@@ -40,7 +44,7 @@ for r in R:
     data = json.dumps(ld, ensure_ascii=False, indent=1).replace('<', '\\u003c')
     ing = ''.join(f'<li>{e(x)}</li>' for x in r['ing'])
     pasos = ''.join(f"<li><h3>{e(p['n'])}</h3><p>{e(p['x'])}</p>" +
-                    (f"<p class=\"ant\">Empieza {dur(p['antes'])} antes de servir</p>" if p['antes'] else '') + '</li>' for p in r['pasos'])
+                    (f"<p class=\"ant\">{hora(r['cena'], p['antes']) + ', ' if r.get('cena') else 'Empieza '}{dur(p['antes'])} antes de servir</p>" if p['antes'] else '') + '</li>' for p in r['pasos'])
     body = f'''<header><a href="{base}/">‹ Todas las recetas</a>
 <div class="hero"><div><h1>{e(r['nombre'])}</h1><p>{e(r['desc'])} {e(r['resumen'])}.</p></div><img src="{base}/{r['foto']}" alt=""></div></header>
 <main><h2>Ingredientes</h2><ul>{ing}</ul><h2>Pasos</h2><ol>{pasos}</ol><p class="ant">{e(r['nota'])}</p><p class="ant"><a href="{r['fuente']}">{e(r['credito'])}</a></p></main>'''
