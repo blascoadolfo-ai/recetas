@@ -3,22 +3,22 @@
   "id": "roast-beef",
   "nombre": "Roast beef de ribeye",
   "desc": "Sellado en el Coyote y terminado lento en el horno. Término medio rojo.",
-  "porciones": 15,
+  "porciones": 14,
   "prep": "PT25M",
   "coccion": "PT2H45M",
   "total": "PT4H15M",
-  "resumen": "15 personas · 4 h 15 min",
+  "resumen": "14 personas · 4 h 15 min",
   "dibujo": "roast",
   "ing": [
-   "3500 g de ribeye sin hueso, en una sola pieza",
-   "35 g de sal",
+   "3330 g de ribeye sin hueso, en una sola pieza",
+   "33 g de sal",
    "5 g de pimienta negra molida",
    "3 kg de papas"
   ],
   "pasos": [
    {
     "n": "Salar",
-    "x": "Seca bien los 3500 g de ribeye y cúbrelo con los 35 g de sal. Déjalo destapado en el refrigerador hasta sellarlo.",
+    "x": "Seca bien los 3330 g de ribeye y cúbrelo con los 33 g de sal. Déjalo destapado en el refrigerador hasta sellarlo.",
     "antes": null,
     "t": 0
    },
