@@ -4,17 +4,18 @@
   "nombre": "Roast beef de ribeye",
   "desc": "Sellado en el Coyote y terminado lento en el horno. Término medio rojo.",
   "porciones": 14,
-  "prep": "PT25M",
-  "coccion": "PT2H45M",
-  "total": "PT4H15M",
-  "resumen": "14 personas · 4 h 15 min",
+  "prep": "PT40M",
+  "coccion": "PT4H30M",
+  "total": "PT5H10M",
+  "resumen": "14 personas · 5 h 10 min",
   "dibujo": "roast",
   "ing": [
    "3330 g de ribeye sin hueso, en una sola pieza",
    "500 g de filetes chicos, 3 piezas",
    "38 g de sal",
    "5 g de pimienta negra molida",
-   "3 kg de papas"
+   "3 kg de papas",
+   "1 kg de orzo seco"
   ],
   "pasos": [
    {
@@ -24,8 +25,14 @@
     "t": 0
    },
    {
+    "n": "Pre-hornear papas",
+    "x": "Precalienta el horno a 220 °C, unos 15 minutos. Hornea los 3 kg de papas 35 minutos, hasta que estén casi listas.",
+    "antes": 310,
+    "t": 50
+   },
+   {
     "n": "Preparar",
-    "x": "Prende el Coyote al máximo y precalienta el horno en Convection Roast a 120 °C, unos 15 minutos. Si tienes hilo de algodón, amarra la carne.",
+    "x": "Baja el horno a 120 °C en Convection Roast y prende el Coyote al máximo, 15 minutos. Deja enfriar las papas y guárdalas en el refrigerador.",
     "antes": 255,
     "t": 15
    },
@@ -61,9 +68,27 @@
    },
    {
     "n": "Papas",
-    "x": "Hornea los 3 kg de papas a 220 °C por 45 minutos. Voltéalas a la mitad. Mete también una charola vacía para los filetes.",
+    "x": "Mete las papas tapadas con aluminio a 220 °C, 20 minutos. Mete también una charola vacía para los filetes.",
     "antes": 60,
-    "t": 45
+    "t": 20
+   },
+   {
+    "n": "Agua para el orzo",
+    "x": "Pon a hervir 8 litros de agua con sal, en una olla grande o en dos.",
+    "antes": 50,
+    "t": 0
+   },
+   {
+    "n": "Destapar las papas",
+    "x": "Quita el aluminio y deja dorar las papas 25 minutos.",
+    "antes": 40,
+    "t": 25
+   },
+   {
+    "n": "Orzo",
+    "x": "Echa 1 kg de orzo al agua hirviendo y cuécelo 9 minutos. Escúrrelo y ponle aceite de oliva para que no se pegue.",
+    "antes": 25,
+    "t": 9
    },
    {
     "n": "Filetes",
@@ -94,7 +119,7 @@
   "foto": "roast-beef.jpg",
   "credito": "Foto: Akahito Yamabe, dominio público (CC0)",
   "fuente": "https://commons.wikimedia.org/wiki/File:Roast_beef_dish.jpg",
-  "cena": "22:00"
+  "cena": "21:30"
  },
  {
   "id": "picana",
