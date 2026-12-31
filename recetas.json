@@ -4,20 +4,17 @@
   "nombre": "Roast beef de ribeye",
   "desc": "Sellado en el Coyote y terminado lento en el horno. Término medio rojo.",
   "porciones": 14,
-  "prep": "PT40M",
-  "coccion": "PT4H30M",
-  "total": "PT5H10M",
-  "resumen": "14 personas · 5 h 10 min",
+  "prep": "PT25M",
+  "coccion": "PT2H45M",
+  "total": "PT4H15M",
+  "resumen": "14 personas · 4 h 15 min",
   "dibujo": "roast",
   "ing": [
    "3330 g de ribeye sin hueso, en una sola pieza",
    "500 g de filetes chicos, 3 piezas",
    "38 g de sal",
    "5 g de pimienta negra molida",
-   "3 kg de papas",
-   "1 kg de orzo seco",
-   "1 kg de chícharos limpios o congelados",
-   "50 g de mantequilla"
+   "3 kg de papas precocidas, tapadas con aluminio"
   ],
   "pasos": [
    {
@@ -27,14 +24,8 @@
     "t": 0
    },
    {
-    "n": "Pre-hornear papas",
-    "x": "Precalienta el horno a 220 °C, unos 15 minutos. Hornea los 3 kg de papas 35 minutos, hasta que estén casi listas.",
-    "antes": 310,
-    "t": 50
-   },
-   {
     "n": "Preparar",
-    "x": "Baja el horno a 120 °C en Convection Roast y prende el Coyote al máximo, 15 minutos. Deja enfriar las papas y guárdalas en el refrigerador.",
+    "x": "Prende el asador al máximo y precalienta el horno en Convection Roast a 120 °C, unos 15 minutos.",
     "antes": 255,
     "t": 15
    },
@@ -57,68 +48,26 @@
     "t": 0
    },
    {
-    "n": "Reposar",
-    "x": "Saca la carne y tápala con aluminio flojo. Déjala reposar 60 minutos. Sube a unos 55 °C.",
+    "n": "Sale la carne, entran las papas",
+    "x": "Tapa la carne con aluminio y déjala reposar. Sube el horno a 220 °C sin la sonda. Mete las papas tapadas y una charola vacía.",
     "antes": 75,
-    "t": 60
-   },
-   {
-    "n": "Subir el horno",
-    "x": "Quita la sonda del horno y súbelo a 220 °C, unos 15 minutos.",
-    "antes": 75,
-    "t": 15
-   },
-   {
-    "n": "Papas",
-    "x": "Mete las papas tapadas con aluminio a 220 °C, 20 minutos. Mete también una charola vacía para los filetes.",
-    "antes": 60,
-    "t": 20
-   },
-   {
-    "n": "Poner el agua",
-    "x": "Pon a hervir 8 litros de agua con sal para el orzo y otra olla con 4 litros para los chícharos.",
-    "antes": 50,
-    "t": 0
-   },
-   {
-    "n": "Destapar las papas",
-    "x": "Quita el aluminio y deja dorar las papas 25 minutos.",
-    "antes": 40,
-    "t": 25
-   },
-   {
-    "n": "Orzo",
-    "x": "Echa 1 kg de orzo al agua hirviendo y cuécelo 9 minutos. Escúrrelo y ponle aceite de oliva para que no se pegue.",
-    "antes": 25,
-    "t": 9
+    "t": 55
    },
    {
     "n": "Filetes",
-    "x": "Pon los 3 filetes secos y con aceite en la charola caliente. Hornéalos 12 minutos. Si son delgados, mételos 5 minutos después.",
+    "x": "Pon los 3 filetes secos y con aceite en la charola caliente. Sube el horno a 250 °C. Si son delgados, mételos 5 minutos después.",
     "antes": 20,
-    "t": 12
+    "t": 8
    },
    {
-    "n": "Sacar las papas",
-    "x": "Saca las papas y sube el horno a 250 °C. Voltea los filetes.",
-    "antes": 15,
-    "t": 0
-   },
-   {
-    "n": "Costra final",
-    "x": "Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente. Deja adentro los filetes. Saca todo al terminar.",
+    "n": "Salen las papas, entra la carne",
+    "x": "Saca las papas y voltea los filetes. Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente.",
     "antes": 12,
     "t": 5
    },
    {
-    "n": "Chícharos",
-    "x": "Cuece 1 kg de chícharos 3 minutos en agua hirviendo con sal. Escúrrelos y ponles 50 g de mantequilla.",
-    "antes": 10,
-    "t": 3
-   },
-   {
     "n": "Rebanar",
-    "x": "Quita el hilo. Rebana a lo ancho con cuchillo largo y afilado, de medio centímetro o menos. Haz lo mismo con los filetes.",
+    "x": "Saca todo y quita el hilo. Rebana a lo ancho con cuchillo largo y afilado, de medio centímetro o menos. Rebana también los filetes.",
     "antes": 5,
     "t": 0
    }
