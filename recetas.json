@@ -16,7 +16,8 @@
    "5 g de pimienta negra molida",
    "3 kg de papas",
    "1 kg de orzo seco",
-   "500 g de chícharos limpios o congelados"
+   "1 kg de chícharos limpios o congelados",
+   "50 g de mantequilla"
   ],
   "pasos": [
    {
@@ -74,8 +75,8 @@
     "t": 20
    },
    {
-    "n": "Agua para el orzo",
-    "x": "Pon a hervir 8 litros de agua con sal, en una olla grande o en dos.",
+    "n": "Poner el agua",
+    "x": "Pon a hervir 8 litros de agua con sal para el orzo y otra olla con 4 litros para los chícharos.",
     "antes": 50,
     "t": 0
    },
@@ -87,7 +88,7 @@
    },
    {
     "n": "Orzo",
-    "x": "Cuece 1 kg de orzo 9 minutos. En los últimos 2 minutos agrega 500 g de chícharos. Escurre y ponle aceite de oliva.",
+    "x": "Echa 1 kg de orzo al agua hirviendo y cuécelo 9 minutos. Escúrrelo y ponle aceite de oliva para que no se pegue.",
     "antes": 25,
     "t": 9
    },
@@ -108,6 +109,12 @@
     "x": "Mete la carne 5 minutos, sin aluminio ni sonda, para que la costra quede crujiente. Deja adentro los filetes. Saca todo al terminar.",
     "antes": 12,
     "t": 5
+   },
+   {
+    "n": "Chícharos",
+    "x": "Cuece 1 kg de chícharos 3 minutos en agua hirviendo con sal. Escúrrelos y ponles 50 g de mantequilla.",
+    "antes": 10,
+    "t": 3
    },
    {
     "n": "Rebanar",
